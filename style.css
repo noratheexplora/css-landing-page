@@ -134,3 +134,7 @@ body.motd #banner h1 { font-size: 22px; }
   .cols { flex-direction: column; }
   #banner h1 { font-size: 22px; }
 }
+
+/* rules list */
+.box .in > ol { margin: 2px 0 0 20px; padding: 0; }
+.box .in > ol li { margin: 2px 0; }
