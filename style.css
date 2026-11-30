@@ -150,3 +150,19 @@ body.motd .blink { animation: none; }
 .box .in.notes h3 { margin: 8px 0 2px; font-size: 12px; color: #7a2a8a; }
 .box .in.notes h3:first-child { margin-top: 0; }
 .box .in.notes ul { margin: 0 0 6px; padding-left: 18px; }
+
+/* Light version for the in-game MOTD browser (?motd=1 in the server's motd.txt). Scrolling the
+   full page crashed the game (2026-11-29): flat colors, no gradients/shadows, no nav, latest notes only. */
+p.older { display: none; }
+.ingame body { background: #f7d6ee; }
+.ingame #wrap { box-shadow: none; margin: 4px auto; }
+.ingame #banner { background: #d46fe0; }
+.ingame #banner h1, .ingame #banner .tagline { text-shadow: none; }
+.ingame .box h2 { background: #c45fc8; }
+.ingame #nav { display: none; }
+.ingame .blink { animation: none; }
+.ingame .in.notes { max-height: none; overflow: visible; }
+.ingame .in.notes h3 ~ h3, .ingame .in.notes ul ~ ul { display: none; }
+.ingame .in.notes ul li:nth-last-child(n+9) { display: none; }
+.ingame p.older { display: block; margin: 4px 0 0; font-size: 11px; color: #7a2a8a; }
+.ingame * { box-shadow: none !important; text-shadow: none !important; }
